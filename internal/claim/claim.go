@@ -19,8 +19,8 @@ import (
 	"time"
 
 	"github.com/PelicanPlatform/classad/classad"
-	"github.com/bbockelm/cedar/commands"
-	"github.com/bbockelm/cedar/security"
+	"github.com/htcondor/cedar/commands"
+	"github.com/htcondor/cedar/security"
 )
 
 // Claim command integers. cedar/commands already defines REQUEST_CLAIM (442),

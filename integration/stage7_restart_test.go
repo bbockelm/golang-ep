@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bbockelm/cedar/security"
+	"github.com/htcondor/cedar/security"
 	htcondor "github.com/htcondor/golang-htcondor"
 	hstartd "github.com/htcondor/golang-htcondor/startd"
 

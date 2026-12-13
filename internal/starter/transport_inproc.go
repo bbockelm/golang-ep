@@ -6,7 +6,7 @@ import (
 	"net"
 	"sync"
 
-	"github.com/bbockelm/cedar/stream"
+	"github.com/htcondor/cedar/stream"
 )
 
 // NewInprocPair builds the goroutine-mode transport: the control channel is a

@@ -11,9 +11,9 @@ import (
 	"time"
 
 	"github.com/PelicanPlatform/classad/classad"
-	"github.com/bbockelm/cedar/security"
-	cedarserver "github.com/bbockelm/cedar/server"
 	shadow "github.com/bbockelm/golang-ap/shadow"
+	"github.com/htcondor/cedar/security"
+	cedarserver "github.com/htcondor/cedar/server"
 	hstartd "github.com/htcondor/golang-htcondor/startd"
 )
 
