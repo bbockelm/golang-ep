@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bbockelm/cedar/message"
-	"github.com/bbockelm/cedar/stream"
+	"github.com/htcondor/cedar/message"
+	"github.com/htcondor/cedar/stream"
 )
 
 // writeAd writes an ad in HTCondor putClassAd wire form on out: PutInt(numExprs)

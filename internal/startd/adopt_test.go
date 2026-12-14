@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/bbockelm/cedar/security"
+	"github.com/htcondor/cedar/security"
 
 	"github.com/bbockelm/golang-ep/internal/claim"
 	"github.com/bbockelm/golang-ep/internal/persist"

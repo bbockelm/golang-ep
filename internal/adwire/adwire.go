@@ -21,7 +21,7 @@ import (
 	"strings"
 
 	"github.com/PelicanPlatform/classad/classad"
-	"github.com/bbockelm/cedar/message"
+	"github.com/htcondor/cedar/message"
 )
 
 // SecretMarker is HTCondor's SECRET_MARKER (classad_oldnew.cpp:39).

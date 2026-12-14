@@ -14,8 +14,8 @@ import (
 	"time"
 
 	"github.com/PelicanPlatform/classad/classad"
-	"github.com/bbockelm/cedar/message"
-	cedarserver "github.com/bbockelm/cedar/server"
+	"github.com/htcondor/cedar/message"
+	cedarserver "github.com/htcondor/cedar/server"
 	"github.com/htcondor/golang-htcondor/logging"
 
 	"github.com/bbockelm/golang-ep/internal/adwire"
